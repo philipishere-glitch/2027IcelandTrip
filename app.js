@@ -32,7 +32,7 @@ const tasks=[
  {id:'sand',label:'Book Sand Hotel · September 26–27',fixed:true},
  {id:'flights-nyc',label:'Book four return flights from New York'},
  {id:'flights-ams',label:'Book two return flights from Amsterdam'},
- {id:'van',label:'Reserve spacious nine-seater rental van'},
+ {id:'van',label:'Reserve Ford Tourneo or similar rental van',fixed:true},
  {id:'documents',label:'Check travel documents and insurance'},
  {id:'lunch',label:'Reserve Friðheimar lunch · October 1',fixed:true},
  {id:'horses',label:'Arrange optional horse and stable visit'},
