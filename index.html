@@ -25,10 +25,14 @@
 @media(max-width:480px){.hero-caption{max-width:calc(100% - 40px);gap:6px}.aurora-motion-toggle{font-size:.65rem;padding:4px 7px}}
 @media print{.hero-aurora-canvas,.hero.aurora-motion-ready::after,.aurora-motion-toggle,.hero-caption{display:none!important}}
 </style>
+<style>
+/* Optional dining suggestions only */
+.food-options{padding-bottom:76px}.food-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.food-option{background:var(--paper);border:1px solid var(--line);padding:18px 20px;min-width:0}.food-option h3{font-size:1.25rem;margin:6px 0 8px;font-family:Georgia,serif}.food-option h3 a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}.food-option h3 a:hover{color:var(--jade)}.food-location{font-size:.875rem;line-height:1.35;color:var(--jade);font-weight:700;margin:0}.food-option p:last-child{margin:0;color:var(--muted);font-size:.95rem;line-height:1.5}.food-note{font-size:.875rem;color:var(--muted);margin:14px 0 0}@media(max-width:650px){.food-options-grid{grid-template-columns:1fr}.food-options{padding-bottom:48px}.food-option{padding:16px 18px}}
+</style>
 </head>
 <body>
 <header class="hero" id="home">
-  <nav class="nav"><a class="brand" href="#home"><span class="brandmark">✳</span> ICELAND <span class="brandyear">2027</span></a><div class="navlinks"><a href="#route-map">Route map</a><a href="#itinerary">Itinerary</a><a href="#stay">Stay</a><a href="#aurora">Northern lights</a><a href="#planning">Planning</a></div></nav>
+  <nav class="nav"><a class="brand" href="#home"><span class="brandmark">✳</span> ICELAND <span class="brandyear">2027</span></a><div class="navlinks"><a href="#route-map">Route map</a><a href="#itinerary">Itinerary</a><a href="#food">Food</a><a href="#stay">Stay</a><a href="#aurora">Northern lights</a><a href="#planning">Planning</a></div></nav>
   <div class="hero-inner">
     <p class="eyebrow light">A family journey · 25 September – 2 October 2027</p>
     <h1>Under the<br><em>Northern Lights.</em></h1>
@@ -81,6 +85,16 @@
   <div class="section-head"><div><p class="eyebrow">September 25 – October 2</p><h2>Day by day.</h2></div><p>A relaxed pace, scenic stops and evenings back at our hotel. The exact order may change with the weather.</p></div>
   <div class="toolbar"><span>All times local · driving estimates exclude sightseeing and short meal detours</span><button id="expand" class="outline" type="button">Expand all schedules</button></div>
   <div id="days" class="days"></div>
+</section>
+<section class="food-options wrap" id="food">
+  <div class="section-head"><div><p class="eyebrow">Food &amp; drink</p><h2>Other places to eat.</h2></div><p>Optional stops along our route. Our daily meal plans and confirmed reservations stay as they are.</p></div>
+  <div class="food-options-grid">
+    <article class="food-option"><p class="food-location">Selfoss · Sep 27 · Lunch</p><h3><a href="https://www.byrjaselfoss.is/en-gb" target="_blank" rel="noopener">Byrja</a></h3><p>Brunch favourites, eggs Benedict, sandwiches and salads. A convenient stop on the drive to Rangá.</p></article>
+    <article class="food-option"><p class="food-location">Reykjavík · Sep 26–27 · Lunch or dinner</p><h3><a href="https://101reykjavikstreetfood.is/menu/" target="_blank" rel="noopener">101 Reykjavík Street Food</a></h3><p>Icelandic lamb soup, fish stew and fish and chips; an informal city-centre option.</p></article>
+    <article class="food-option"><p class="food-location">Selfoss · Sep 27 · Lunch or coffee</p><h3><a href="https://www.kaffikrus.is/en" target="_blank" rel="noopener">Kaffi Krús</a></h3><p>A relaxed restaurant and café with a varied menu, cakes and coffee near Byrja.</p></article>
+    <article class="food-option"><p class="food-location">Vík · Sep 30 · Lunch</p><h3><a href="https://thesoup.company/" target="_blank" rel="noopener">The Soup Company</a></h3><p>Hearty soups, including Icelandic lamb soup, with a second serving included for soup orders.</p></article>
+  </div>
+  <p class="food-note">Check seasonal hours and table availability for six closer to our trip.</p>
 </section>
 <section class="stay" id="stay">
 <div class="wrap">
